@@ -1,0 +1,3 @@
+- DOS SANTOS BANDEIRA Gabriel - 22306697 - DOS SANTOS BANDEIRA gabriel @dossantg
+- DRON--JEANNEQUIN Dimitri - 22302020 - DRON JEANNEQUIN dimitri @dronjean
+- GARCIA URDIALES Hugo - 22201752 - GARCIA URDIALES hugo @garciaur 
